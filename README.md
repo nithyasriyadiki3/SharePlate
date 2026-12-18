@@ -1,8 +1,8 @@
-# SharePlate — Smart Food Rescue Network (v2)
+# SharePlate — Smart Food Rescue Network 
 
 **Every meal deserves a destination.** SharePlate connects food donors with NGOs so surplus food is rescued, collected and delivered instead of wasted.
 
-## What's new in v2
+## What's new 
 
 | Feature | How it works |
 |---|---|
@@ -36,7 +36,7 @@ Open http://localhost:5173 · API health: http://localhost:5000/api/health
 
 The client reads `VITE_API_URL` (default `http://localhost:5000/api`) from `client/.env`.
 
-### Upgrading from the earlier build
+###  build
 On start-up the server back-fills `remainingQuantity` on old donations. The previous partial-claim prototype wrote claims without ids and stored `claimedBy`; if you have old test data with claims, **drop the `shareplate` database** (`mongosh shareplate --eval "db.dropDatabase()"`) for a clean start.
 
 ## Demo walkthrough
@@ -129,7 +129,7 @@ client/  src/pages (Landing Auth Dashboard Discover NewDonation History Profile)
          src/components src/hooks src/lib  ui.css (v2 styles on top of App.css)
 ```
 
-## Bugs fixed from the previous build
+## Bugs fixed 
 - Server crashed on start: `myDonations` was exported but never defined.
 - `getDonation` was declared twice.
 - Donor dashboard double-counted delivered/active claims; impact mixed incompatible units.
